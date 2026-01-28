@@ -19,10 +19,10 @@ Flux currently faces a critical bottleneck that limits mass adoption by Enterpri
 
 ## 2. The Solution: The "Compliance Sidecar" Architecture
 
-Instead of embedding a "Policing AI" directly into the FluxOS kernel (which is risky and rigid), I propose a **Sidecar Microservice Architecture**.
+To ensure modularity and system stability, I propose a **Sidecar Microservice Architecture**. This approach decouples the compliance logic from the core FluxOS.
 
 ### A. Technical Concept
-We treat Compliance as a modular Application, not a core OS function.
+We treat Compliance as a modular Application, operating alongside the core OS.
 
 * **The Architecture:** Every Flux Node runs an optional "Sidecar Container" alongside the workloads.
 * **The AI Engine:** This sidecar runs a lightweight LLM/Classifier (trained on specific local laws) utilizing a fraction of the node's GPU (a perfect **PoUW** use case).
